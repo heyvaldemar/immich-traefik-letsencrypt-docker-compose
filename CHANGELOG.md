@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [2.1.24] - 2026-12-06
+
 ### Security
 
 - **`valkey/valkey:9` was rebuilt upstream**; the pin moved from `sha256:169567d6288e…` to `sha256:1b0f8bddc9e9…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
@@ -375,7 +379,8 @@ fleet standard established in
   running in that container whether it is ready. Left inherited, the container
   is unhealthy forever and the upgrade drill waits for it.
 
-[Unreleased]: https://github.com/heyvaldemar/immich-traefik-letsencrypt-docker-compose/compare/v2.1.23...HEAD
+[Unreleased]: https://github.com/heyvaldemar/immich-traefik-letsencrypt-docker-compose/compare/v2.1.24...HEAD
+[2.1.24]: https://github.com/heyvaldemar/immich-traefik-letsencrypt-docker-compose/compare/v2.1.23...v2.1.24
 [2.1.23]: https://github.com/heyvaldemar/immich-traefik-letsencrypt-docker-compose/compare/v2.1.22...v2.1.23
 [2.1.22]: https://github.com/heyvaldemar/immich-traefik-letsencrypt-docker-compose/compare/v2.1.21...v2.1.22
 [2.1.21]: https://github.com/heyvaldemar/immich-traefik-letsencrypt-docker-compose/compare/v2.1.20...v2.1.21
