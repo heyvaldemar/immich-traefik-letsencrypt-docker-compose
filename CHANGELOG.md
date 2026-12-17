@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [2.1.28] - 2026-12-17
+
 ### Changed
 
 - **`ghcr.io/immich-app/immich-server:v3.4.2` moved to `ghcr.io/immich-app/immich-server:v3.4.3`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
@@ -408,7 +412,8 @@ fleet standard established in
   running in that container whether it is ready. Left inherited, the container
   is unhealthy forever and the upgrade drill waits for it.
 
-[Unreleased]: https://github.com/heyvaldemar/immich-traefik-letsencrypt-docker-compose/compare/v2.1.27...HEAD
+[Unreleased]: https://github.com/heyvaldemar/immich-traefik-letsencrypt-docker-compose/compare/v2.1.28...HEAD
+[2.1.28]: https://github.com/heyvaldemar/immich-traefik-letsencrypt-docker-compose/compare/v2.1.27...v2.1.28
 [2.1.27]: https://github.com/heyvaldemar/immich-traefik-letsencrypt-docker-compose/compare/v2.1.26...v2.1.27
 [2.1.26]: https://github.com/heyvaldemar/immich-traefik-letsencrypt-docker-compose/compare/v2.1.25...v2.1.26
 [2.1.25]: https://github.com/heyvaldemar/immich-traefik-letsencrypt-docker-compose/compare/v2.1.24...v2.1.25
