@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [2.1.29] - 2026-12-18
+
 ### Security
 
 - **`traefik:3.8` was rebuilt upstream**; the pin moved from `sha256:941d9c397e4e…` to `sha256:1701c98c915d…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
@@ -414,7 +418,8 @@ fleet standard established in
   running in that container whether it is ready. Left inherited, the container
   is unhealthy forever and the upgrade drill waits for it.
 
-[Unreleased]: https://github.com/heyvaldemar/immich-traefik-letsencrypt-docker-compose/compare/v2.1.28...HEAD
+[Unreleased]: https://github.com/heyvaldemar/immich-traefik-letsencrypt-docker-compose/compare/v2.1.29...HEAD
+[2.1.29]: https://github.com/heyvaldemar/immich-traefik-letsencrypt-docker-compose/compare/v2.1.28...v2.1.29
 [2.1.28]: https://github.com/heyvaldemar/immich-traefik-letsencrypt-docker-compose/compare/v2.1.27...v2.1.28
 [2.1.27]: https://github.com/heyvaldemar/immich-traefik-letsencrypt-docker-compose/compare/v2.1.26...v2.1.27
 [2.1.26]: https://github.com/heyvaldemar/immich-traefik-letsencrypt-docker-compose/compare/v2.1.25...v2.1.26
